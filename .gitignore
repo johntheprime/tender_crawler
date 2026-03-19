@@ -1,0 +1,24 @@
+# === OS / Editor ===
+.DS_Store
+.idea/
+.vscode/
+
+# === Secrets / local env ===
+.env
+.env.*
+!.env.example
+
+# === Logs ===
+*.log
+
+# === Rust / Cargo ===
+**/target/
+**/.cargo-home/
+**/.cargo-target/
+
+# === Node / Vite ===
+**/node_modules/
+**/dist/
+**/.vite/
+**/.cache/
+
